@@ -35,4 +35,6 @@ Now we have another vector to make recommendations. If my meta scores end up -3.
 I think this idea lends better to the group working together. The team needs input, there are 11 members and only a handful working on it. 
 
 
+Readers:
 
+Christopher Nellis
