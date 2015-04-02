@@ -38,3 +38,4 @@ I think this idea lends better to the group working together. The team needs inp
 Readers:
 
 Christopher Nellis
+Bryan Garcia
