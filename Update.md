@@ -32,8 +32,9 @@ Can probably see where this going, obviously If I am at 4.9 and i vote this book
 
 Now we have another vector to make recommendations. If my meta scores end up -3.4 , 4.6 , 2.1 , and someone else with scores similar recommends a book 5 stars, I want to take that into consideration. 
 
-I think this idea lends better to the group working together. The team needs input, there are 11 members and only a handful working on it. 
+I think this idea lends better to the group working together. The team needs input, there are 11 members and only a handful working on it. (i'm so humble but skilled guise) 
 
+I stumbled upon this page while browsing 'explore'. My suggestion would be to use a larger scale for your meta scores, and avoid negatives and doubles. In the event that you will be accessing this number, it will make your meta more compatible with any methods that may use it. Also, you should probably make this wiki a bit more secure; whoever is the owner of this GIT page should restrict wiki editing to contributors ONLY. Finally, your punctuation sucks.
 
 Readers:
 
